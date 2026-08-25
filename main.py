@@ -22,7 +22,7 @@ annual_rate = st.number_input(
     "Годовая доходность, %",
     min_value=0.0,
     value=15.0,
-    step=1
+    step=0.1
 )
 
 years = st.number_input(
